@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Key Smash Speed Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="panel">
+    <h1>Key Smash Speed Game</h1>
+    <p>Type the target line as fast as you can. Best score saves in your browser.</p>
+
+    <div class="target-wrap">
+      <p class="label">target</p>
+      <div id="target" class="target"></div>
+    </div>
+
+    <label for="typed">your text</label>
+    <input id="typed" type="text" autocomplete="off" spellcheck="false" />
+
+    <div class="buttons">
+      <button id="new-round">new round</button>
+      <button id="check">check score</button>
+    </div>
+
+    <p id="result">Press "new round" to start.</p>
+    <p class="score">Best WPM: <span id="best">0</span></p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
